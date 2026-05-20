@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561648455662",
+    "project_id": "kreedapreranascout",
+    "storage_bucket": "kreedapreranascout.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561648455662:android:a3e6ff608a62c28af108ff",
+        "android_client_info": {
+          "package_name": "com.example.kreedapraranascout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIHufLSbBP2_YXEIkSNZbkmqW9qmV-KSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
