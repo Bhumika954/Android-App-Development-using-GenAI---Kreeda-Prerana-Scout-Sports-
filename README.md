@@ -243,19 +243,20 @@ AI Analysis + Leaderboard + Graph Analytics
 
 ## Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+<img width="687" height="698" alt="image" src="https://github.com/user-attachments/assets/44d5219e-21f1-4916-a8e8-0467af28ed80" />
+
 
 ---
 
 ## Add Athlete
 
-![Add Athlete](screenshots/add-athlete.png)
+<img width="687" height="698" alt="image" src="https://github.com/user-attachments/assets/64150183-ac6f-433d-9fc6-269c7fcc62f2" />
 
 ---
 
 ## View Athletes
 
-![View Athletes](screenshots/view-athletes.png)
+<img width="712" height="683" alt="image" src="https://github.com/user-attachments/assets/257004cd-f3c9-4642-b6b1-84cc07995a45" />
 
 ---
 
@@ -273,19 +274,21 @@ AI Analysis + Leaderboard + Graph Analytics
 
 ## Leaderboard
 
-![Leaderboard](screenshots/leaderboard.png)
+<img width="712" height="683" alt="image" src="https://github.com/user-attachments/assets/cbdbeb03-2347-471d-9091-fe57eaa295fb" />
+
 
 ---
 
 ## AI Insights
+<img width="642" height="700" alt="image" src="https://github.com/user-attachments/assets/029be769-eff0-4755-ba2b-3e8c3d7b473a" />
 
-![AI Insights](screenshots/ai-insights.png)
 
 ---
 
 ## Talent Analytics
 
-![Talent Analytics](screenshots/talent-analytics.png)
+<img width="642" height="700" alt="image" src="https://github.com/user-attachments/assets/20eb5e8d-01ea-4125-be7f-5f9c59909c73" />
+
 
 ---
 
